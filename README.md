@@ -5,7 +5,7 @@
 ![Display](https://img.shields.io/badge/Display-SSD1306%20128x32%20OLED-purple)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-Recovered ESP32 voltage telemetry and system-health monitor integrated with **Arduino IoT Cloud**, featuring a `128×32` SSD1306 OLED readout, configurable `BeepPattern` alarm state machine, local web server, and remote buzzer toggle.
+Recovered ESP32 voltage telemetry and system-health monitor (showcased at CIT's **First-Year Innovative Ideas Competition** as **"Smart Vehicle Health System"**) integrated with **Arduino IoT Cloud**, featuring a `128×32` SSD1306 OLED readout, configurable `BeepPattern` alarm state machine, local web server, and remote buzzer toggle.
 
 ---
 
